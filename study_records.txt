@@ -1,0 +1,4 @@
+学習記録一覧
+====================
+id=1, date=2026-05-27, subject=Python, minutes=90
+id=3, date=2026-05-28, subject=Python, minutes=45
